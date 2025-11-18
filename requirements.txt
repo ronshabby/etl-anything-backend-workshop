@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+PyMuPDF
+anthropic
+python-dotenv
+python-multipart
